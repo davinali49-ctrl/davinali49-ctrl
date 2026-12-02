@@ -26,10 +26,6 @@ Informatics engineering student at **Universitas Wahidiyah Kediri**. Ruang ekspe
   <img width="48%" src="https://streak-stats.demolab.com?user=davinali49-ctrl&background=0A1220&border=1E3A5F&stroke=1E3A5F&ring=5B8DEF&fire=5B8DEF&currStreakNum=E6EEF7&currStreakLabel=5B8DEF&sideNums=E6EEF7&sideLabels=C9D6E3&dates=7A8CA3&border_radius=8" alt="GitHub streak">
 </p>
 
-<p>
-  <img src="https://github-profile-trophy-one.vercel.app/?username=davinali49-ctrl&theme=nord&no-frame=true&no-bg=true&column=4&title=Stars,Commits,Repositories,Followers&margin-w=10&margin-h=10" alt="GitHub trophies">
-</p>
-
 `CONTRIBUTIONS`
 
 <p>
