@@ -2,7 +2,7 @@
   <img src="./assets/header.svg" width="100%" alt="Muhammad Davin Ali Fikri — Informatics Engineering Student, Universitas Wahidiyah Kediri">
 </p>
 
-Informatics engineering student at **Universitas Wahidiyah Kediri**. Ruang eksperimen ku.
+Informatics engineering student at **Universitas Wahidiyah Kediri**. an experimental and learning space.
 
 `STACK`
 
