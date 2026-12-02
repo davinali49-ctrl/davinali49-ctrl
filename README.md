@@ -2,7 +2,7 @@
   <img src="./assets/header.svg" width="100%" alt="Muhammad Davin Ali Fikri — Informatics Engineering Student, Universitas Wahidiyah Kediri">
 </p>
 
-Informatics engineering student at **Universitas Wahidiyah Kediri**. I build small web apps and tools; most of what's here started as a personal experiment.
+Informatics engineering student at **Universitas Wahidiyah Kediri**. Ruang eksperimen ku.
 
 `STACK`
 
@@ -11,6 +11,9 @@ Informatics engineering student at **Universitas Wahidiyah Kediri**. I build sma
   <img src="https://img.shields.io/badge/JavaScript-152238?style=flat-square&logo=javascript&logoColor=5B8DEF" alt="JavaScript">
   <img src="https://img.shields.io/badge/HTML5-152238?style=flat-square&logo=html5&logoColor=5B8DEF" alt="HTML5">
   <img src="https://img.shields.io/badge/CSS3-152238?style=flat-square&logo=css&logoColor=5B8DEF" alt="CSS3">
+  <img src="https://img.shields.io/badge/React-152238?style=flat-square&logo=react&logoColor=5B8DEF" alt="React">
+  <img src="https://img.shields.io/badge/EJS-152238?style=flat-square&logo=ejs&logoColor=5B8DEF" alt="EJS">
+  <img src="https://img.shields.io/badge/Express-152238?style=flat-square&logo=express&logoColor=5B8DEF" alt="Express">
   <img src="https://img.shields.io/badge/C-152238?style=flat-square&logo=c&logoColor=5B8DEF" alt="C">
   <img src="https://img.shields.io/badge/C%2B%2B-152238?style=flat-square&logo=cplusplus&logoColor=5B8DEF" alt="C++">
   <img src="https://img.shields.io/badge/VB.NET-152238?style=flat-square&logo=dotnet&logoColor=5B8DEF" alt="VB.NET">
