@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="200" viewBox="0 0 1000 200" role="img" aria-label="Muhammad Davin Ali Fikri — Informatics Engineering Student, Universitas Wahidiyah Kediri">
+  <defs>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#1E3A5F" stroke-opacity="0.22"/>
+    </pattern>
+    <radialGradient id="glow" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#5B8DEF" stop-opacity="0.13"/>
+      <stop offset="1" stop-color="#5B8DEF" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+
+  <rect width="1000" height="200" fill="#0A1220"/>
+  <rect width="1000" height="200" fill="url(#grid)"/>
+  <ellipse cx="170" cy="100" rx="320" ry="160" fill="url(#glow)"/>
+
+  <text x="56" y="44" font-family="'Cascadia Code', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10.5" letter-spacing="3" fill="#3E5A7A">// PROFILE</text>
+
+  <text x="56" y="92" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="40" font-weight="600" letter-spacing="-0.5" fill="#E6EEF7">Muhammad Davin Ali Fikri</text>
+
+  <rect x="56" y="108" width="56" height="2" fill="#5B8DEF"/>
+
+  <text x="56" y="142" font-family="'Cascadia Code', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="13" letter-spacing="3" fill="#5B8DEF">INFORMATICS ENGINEERING STUDENT</text>
+  <text x="56" y="164" font-family="'Cascadia Code', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="13" letter-spacing="3" fill="#7A8CA3">UNIVERSITAS WAHIDIYAH KEDIRI</text>
+
+  <path d="M944 44 L944 156" stroke="#1E3A5F" stroke-width="1"/>
+  <text x="944" y="182" text-anchor="end" font-family="'Cascadia Code', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10.5" letter-spacing="1" fill="#3E5A7A">github.com/davinali49-ctrl</text>
+</svg>
